@@ -9,6 +9,19 @@
     "geom:bbox":"29.71444,-2.00167,29.71444,-2.00167",
     "geom:latitude":-2.00167,
     "geom:longitude":29.71444,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"27",
+    "gn:asciiname":"Gisiza",
+    "gn:country_code":"RW",
+    "gn:dem":1793,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409192,
+    "gn:latitude":-2.00167,
+    "gn:longitude":29.71444,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Gisiza",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421192887 (Muhanga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409192: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409192"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056484,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Gisiza",
     "wof:parent_id":421192887,
     "wof:placetype":"locality",

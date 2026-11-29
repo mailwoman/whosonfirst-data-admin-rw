@@ -9,6 +9,19 @@
     "geom:bbox":"29.2226,-2.2146,29.2226,-2.2146",
     "geom:latitude":-2.2146,
     "geom:longitude":29.2226,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"37",
+    "gn:asciiname":"Gasharu",
+    "gn:country_code":"RW",
+    "gn:dem":1469,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409248,
+    "gn:latitude":-2.2146,
+    "gn:longitude":29.2226,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Gasharu",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421192891 (Nyamasheke), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409248: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409248"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056511,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Gasharu",
     "wof:parent_id":421192891,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.6041,-1.7134,29.6041,-1.7134",
     "geom:latitude":-1.7134,
     "geom:longitude":29.6041,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"34",
+    "gn:asciiname":"Gahanga",
+    "gn:country_code":"RW",
+    "gn:dem":2074,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13406139,
+    "gn:latitude":-1.7134,
+    "gn:longitude":29.6041,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Gahanga",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421169419 (Nyabihu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406139"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056402,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Gahanga",
     "wof:parent_id":421169419,
     "wof:placetype":"locality",

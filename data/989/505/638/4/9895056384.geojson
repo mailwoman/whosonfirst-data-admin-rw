@@ -9,7 +9,20 @@
     "geom:bbox":"30.40766,-1.29289,30.40766,-1.29289",
     "geom:latitude":-1.29289,
     "geom:longitude":30.40766,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"52",
+    "gn:asciiname":"Bugaragara",
+    "gn:country_code":"RW",
+    "gn:dem":1388,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718708,
+    "gn:latitude":-1.29289,
+    "gn:longitude":30.40766,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Bugaragara",
     "gn:population":15732,
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421193621 (Nyagatare), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718708: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718708"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895056384,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Bugaragara",
     "wof:parent_id":421193621,
     "wof:placetype":"locality",

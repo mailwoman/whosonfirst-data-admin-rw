@@ -9,6 +9,18 @@
     "geom:bbox":"29.2446,-1.6936,29.2446,-1.6936",
     "geom:latitude":-1.6936,
     "geom:longitude":29.2446,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Goma",
+    "gn:country_code":"RW",
+    "gn:dem":1494,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7605675,
+    "gn:latitude":-1.6936,
+    "gn:longitude":29.2446,
+    "gn:modification_date":"2010-12-04",
+    "gn:name":"Goma",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85676791 (Western), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7605675: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7605675"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092534,
-    "wof:lastmodified":1795746223,
+    "wof:lastmodified":1795933093,
     "wof:name":"Goma",
     "wof:parent_id":85676791,
     "wof:placetype":"locality",

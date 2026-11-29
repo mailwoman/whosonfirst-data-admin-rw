@@ -9,6 +9,19 @@
     "geom:bbox":"29.8883,-1.6672,29.8883,-1.6672",
     "geom:latitude":-1.6672,
     "geom:longitude":29.8883,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"41",
+    "gn:asciiname":"Tare",
+    "gn:country_code":"RW",
+    "gn:dem":1720,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406166,
+    "gn:latitude":-1.6672,
+    "gn:longitude":29.8883,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Tare",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421203217 (Rulindo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406166"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056416,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Tare",
     "wof:parent_id":421203217,
     "wof:placetype":"locality",

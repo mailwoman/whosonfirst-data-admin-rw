@@ -9,6 +9,19 @@
     "geom:bbox":"29.7397,-2.1772,29.7397,-2.1772",
     "geom:latitude":-2.1772,
     "geom:longitude":29.7397,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"26",
+    "gn:asciiname":"Muhororo",
+    "gn:country_code":"RW",
+    "gn:dem":1770,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409213,
+    "gn:latitude":-2.1772,
+    "gn:longitude":29.7397,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Muhororo",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561299 (Ruhango), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409213: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409213"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056491,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Muhororo",
     "wof:parent_id":1108561299,
     "wof:placetype":"locality",

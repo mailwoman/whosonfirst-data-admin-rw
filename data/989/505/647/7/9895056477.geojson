@@ -9,6 +9,19 @@
     "geom:bbox":"30.0174,-2.0623,30.0174,-2.0623",
     "geom:latitude":-2.0623,
     "geom:longitude":30.0174,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Mpanga",
+    "gn:country_code":"RW",
+    "gn:dem":1329,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409138,
+    "gn:latitude":-2.0623,
+    "gn:longitude":30.0174,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Mpanga",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421204011 (Nyarugenge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409138"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056477,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Mpanga",
     "wof:parent_id":421204011,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"30.2032,-1.8382,30.2032,-1.8382",
     "geom:latitude":-1.8382,
     "geom:longitude":30.2032,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Kigabiro",
+    "gn:country_code":"RW",
+    "gn:dem":1530,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13408689,
+    "gn:latitude":-1.8382,
+    "gn:longitude":30.2032,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kigabiro",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421202327 (Gasabo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408689: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408689"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056446,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Kigabiro",
     "wof:parent_id":421202327,
     "wof:placetype":"locality",

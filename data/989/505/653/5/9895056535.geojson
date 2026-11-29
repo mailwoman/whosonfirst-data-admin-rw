@@ -9,6 +9,19 @@
     "geom:bbox":"30.4301,-2.2513,30.4301,-2.2513",
     "geom:latitude":-2.2513,
     "geom:longitude":30.4301,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"56",
+    "gn:asciiname":"Karenge",
+    "gn:country_code":"RW",
+    "gn:dem":1463,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409356,
+    "gn:latitude":-2.2513,
+    "gn:longitude":30.4301,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Karenge",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561297 (Ngoma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409356: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409356"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056535,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Karenge",
     "wof:parent_id":1108561297,
     "wof:placetype":"locality",
