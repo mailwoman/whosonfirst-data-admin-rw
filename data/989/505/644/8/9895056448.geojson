@@ -9,6 +9,19 @@
     "geom:bbox":"30.2365,-1.8591,30.2365,-1.8591",
     "geom:latitude":-1.8591,
     "geom:longitude":30.2365,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Kabuye",
+    "gn:country_code":"RW",
+    "gn:dem":1470,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13408691,
+    "gn:latitude":-1.8591,
+    "gn:longitude":30.2365,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kabuye",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421202327 (Gasabo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408691: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408691"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056448,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Kabuye",
     "wof:parent_id":421202327,
     "wof:placetype":"locality",

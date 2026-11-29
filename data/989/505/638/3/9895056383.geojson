@@ -9,6 +9,19 @@
     "geom:bbox":"30.46097,-1.49898,30.46097,-1.49898",
     "geom:latitude":-1.49898,
     "geom:longitude":30.46097,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"53",
+    "gn:asciiname":"Lugadzi",
+    "gn:country_code":"RW",
+    "gn:dem":1398,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12495332,
+    "gn:latitude":-1.49898,
+    "gn:longitude":30.46097,
+    "gn:modification_date":"2022-10-20",
+    "gn:name":"Lugadzi",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421204013 (Gatsibo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495332: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495332"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056383,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Lugadzi",
     "wof:parent_id":421204013,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.3597,-2.0026,29.3597,-2.0026",
     "geom:latitude":-2.0026,
     "geom:longitude":29.3597,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"32",
+    "gn:asciiname":"Rusororo",
+    "gn:country_code":"RW",
+    "gn:dem":1490,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409235,
+    "gn:latitude":-2.0026,
+    "gn:longitude":29.3597,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Rusororo",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421190845 (Rutsiro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409235: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409235"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056505,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Rusororo",
     "wof:parent_id":421190845,
     "wof:placetype":"locality",

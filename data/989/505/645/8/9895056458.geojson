@@ -9,6 +9,19 @@
     "geom:bbox":"29.9158,-1.9011,29.9158,-1.9011",
     "geom:latitude":-1.9011,
     "geom:longitude":29.9158,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"28",
+    "gn:asciiname":"Gatare",
+    "gn:country_code":"RW",
+    "gn:dem":1718,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13408742,
+    "gn:latitude":-1.9011,
+    "gn:longitude":29.9158,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Gatare",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421190843 (Kamonyi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408742: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408742"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056458,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Gatare",
     "wof:parent_id":421190843,
     "wof:placetype":"locality",

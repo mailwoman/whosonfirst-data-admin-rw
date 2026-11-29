@@ -9,6 +9,19 @@
     "geom:bbox":"30.41699,-2.21686,30.41699,-2.21686",
     "geom:latitude":-2.21686,
     "geom:longitude":30.41699,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"56",
+    "gn:asciiname":"Ngoma",
+    "gn:country_code":"RW",
+    "gn:dem":1470,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":201706,
+    "gn:latitude":-2.21686,
+    "gn:longitude":30.41699,
+    "gn:modification_date":"2016-07-06",
+    "gn:name":"Ngoma",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108561297 (Ngoma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 201706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/201706"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056380,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Ngoma",
     "wof:parent_id":1108561297,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.3479,-2.091,29.3479,-2.091",
     "geom:latitude":-2.091,
     "geom:longitude":29.3479,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"31",
+    "gn:asciiname":"Karongi",
+    "gn:country_code":"RW",
+    "gn:dem":1805,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13409239,
+    "gn:latitude":-2.091,
+    "gn:longitude":29.3479,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Karongi",
+    "gn:timezone":"Africa/Kigali",
     "iso:country":"RW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421182175 (Karongi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13409239: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13409239"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895056507,
-    "wof:lastmodified":1795735081,
+    "wof:lastmodified":1795933093,
     "wof:name":"Karongi",
     "wof:parent_id":421182175,
     "wof:placetype":"locality",
